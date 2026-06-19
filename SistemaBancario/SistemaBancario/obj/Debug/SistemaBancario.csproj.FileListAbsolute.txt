@@ -1,0 +1,6 @@
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaBancario\SistemaBancario\SistemaBancario\obj\Debug\SistemaBancario.csproj.AssemblyReference.cache
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaBancario\SistemaBancario\SistemaBancario\obj\Debug\SistemaBancario.csproj.CoreCompileInputs.cache
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaBancario\SistemaBancario\SistemaBancario\bin\Debug\SistemaBancario.dll
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaBancario\SistemaBancario\SistemaBancario\bin\Debug\SistemaBancario.pdb
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaBancario\SistemaBancario\SistemaBancario\obj\Debug\SistemaBancario.dll
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaBancario\SistemaBancario\SistemaBancario\obj\Debug\SistemaBancario.pdb

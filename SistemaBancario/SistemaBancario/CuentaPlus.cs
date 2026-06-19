@@ -1,0 +1,60 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SistemaBancario
+{
+    public class CuentaPlus : cuenta
+    {
+        public CuentaPlus(string nombreTitular, int numeroCuenta, double saldoInicial, int tipoCuenta)
+
+        {
+            this.nombreTitular = nombreTitular;
+            this.numeroCuenta = numeroCuenta;
+            this.saldo = saldoInicial;
+            this.tipoCuenta = tipoCuenta;
+
+        }
+
+        public override void RetirarDinero()
+        {
+            Console.WriteLine("Ingrese un monto a retirar: ");
+            float dineroRetiro = float.Parse(Console.ReadLine());
+
+
+
+            if (dineroRetiro > 0 && dineroRetiro < saldo)
+            {
+                saldo = saldo - dineroRetiro- (dineroRetiro * 0.025);
+                Console.WriteLine($"Se retiraron {dineroRetiro} y te quedan {saldo} ");
+            }
+            else
+            {
+                Console.WriteLine("ingrese un monto valido");
+            }
+        }
+
+        public override void DepositarDinero()
+        {
+            Console.WriteLine("Ingrese un monto a depositar: ");
+            float dineroDeposito = float.Parse(Console.ReadLine());
+
+
+            if (dineroDeposito > 0)
+            {
+                saldo = saldo + dineroDeposito;
+                Console.WriteLine("Tenes {saldo}");
+            }
+            else
+            {
+                Console.WriteLine("Ingrese un monto positivo");
+
+            }
+
+        }
+    }
+
+}
+
